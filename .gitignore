@@ -1,0 +1,8 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Personal data Jarvis records on this PC - never commit
+activity/
+.jarvis-data/

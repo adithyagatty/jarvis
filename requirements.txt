@@ -1,0 +1,15 @@
+ollama>=0.6.3
+faster-whisper>=1.1.0
+openwakeword>=0.6.0
+onnxruntime>=1.17
+sounddevice>=0.4.6
+numpy>=1.24
+psutil>=5.9
+pyperclip>=1.8
+pywin32>=306; sys_platform == "win32"
+pycaw>=20240210; sys_platform == "win32"
+comtypes>=1.2; sys_platform == "win32"
+Pillow>=11.2.1
+pypdf>=5.0
+python-docx>=1.1
+openpyxl>=3.1
